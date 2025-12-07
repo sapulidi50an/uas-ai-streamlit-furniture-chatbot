@@ -1,0 +1,3 @@
+streamlit
+requests
+# Add other libraries your app needs, e.g. pandas, numpy, or any ML libs
